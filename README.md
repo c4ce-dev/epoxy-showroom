@@ -1,51 +1,40 @@
-# Epoxy Flooring Website Demo
+# Generic Epoxy Flooring — Standalone Website
 
-A responsive epoxy flooring website built with HTML, CSS, and vanilla JavaScript. Features an interactive finish picker, installation estimate calculator, project gallery, and before-and-after comparisons.
+Extracted from `c4ce-dev/tempo-studio`, `app/epoxy/page.tsx` on main, commit ff039eab5f5f98f6946944953884b7f7d0f0cb6c.
+This is the generic [Your Company] demo, not the Holy City Epoxy Floors route.
 
-## Features
+## Open it
 
-- Interactive flooring finish picker
-- Estimate calculator with square footage and optional upgrades
-- Draggable before-and-after image comparisons
-- Project gallery and sample testimonials
-- Demo client and admin portals
-- Responsive desktop and mobile layouts
-- Local images and assets
+Double-click `index.html` in any modern browser. No installation, npm, build step, server, database, or internet connection is required. You can also upload this folder directly to any static website host.
 
-## Getting Started
+## Files
 
-Download or clone the repository, then open `index.html` in your browser.
+- `index.html` — complete initial landing-page HTML.
+- `styles.css` — locally compiled CSS, including responsive utility styles.
+- `app.js` — plain JavaScript interactions and a small native DOM renderer; no React, Next.js, Framer Motion, Tailwind runtime, or external JavaScript dependencies.
+- `assets/img/epoxy-demo/` — all 23 original generic-demo images.
+- `LICENSES.txt` — attribution for inline Lucide icons.
 
-No installation or build step is required.
+## Included
 
-## Project Structure
+Original landing-page layout, 12-design visualizer, estimate wizard with add-ons, two draggable before/after comparisons, sample reviews, project gallery, and demo admin/client portals. Framework motion effects have been simplified to CSS/native DOM behavior.
 
-- `index.html` — landing-page markup
-- `styles.css` — styling and responsive layouts
-- `app.js` — interactive components and demo state
-- `assets/` — images and supporting assets
+Demo logins: `admin` / `123` and `client` / `123`.
 
-## Demo Access
+## Demo behavior
 
-| Portal | Username | Password |
-| --- | --- | --- |
-| Admin | admin | 123 |
-| Client | client | 123 |
+Quote submission creates an in-memory preview only. Portal records, notifications, SMS actions, and login are demonstrations, not connected services or secure authentication. Data resets when you reload. The JSON export downloads current demo CRM data. Reviews are bundled samples; no Google API request is made. Warranty/contract controls inherited from the source have no real documents attached.
 
-These credentials provide access to demonstration interfaces only.
+Replace the company, owner, city, phone, email, Google profile, service-area, warranty, pricing, and marketing placeholders before using this for a real business. Phone/email links currently contain placeholders. Backend form delivery, live reviews, real SMS, authentication, and persistent records require separate integration.
 
-## Demo Limitations
+## Editing
 
-Quote submissions, notifications, and portal records run locally in memory and reset when the page reloads.
+Landing-page markup is in index.html; the interactive view markup and state are in app.js. When changing copy/layout, update matching content in both files, since JavaScript refreshes the initial markup on load. Search app.js for `function EpoxyDemoPage` for the page implementation and `colorOptions` for design names/images. Styling is fully local in styles.css.
 
-The site does not send emails or SMS messages, provide secure authentication, or connect to a live database. Testimonials and business details are sample content.
+The original repository has not been modified.
 
-## Customization
 
-Replace the company details, contact information, service areas, pricing, and images with your own content.
 
-The initial page markup is included in `index.html`, while interactive views are rendered by `app.js`. Update matching content in both files when changing the layout or copy.
+## Picker thumbnails
 
-## Background
-
-Extracted from the generic epoxy demo in the Tempo Studio repository and adapted into a standalone static website.
+All twelve original finish options use the matching files in `assets/img/epoxy-demo/showroom/`, copied from `public/img/epoxy-demo/showroom/` in the source repository. No additional finish options or custom thumbnail crops are included.
