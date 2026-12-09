@@ -1240,7 +1240,7 @@ function EpoxyDemoPage() {
                             h("a", { href: "mailto:[your@email.com]", className: "hidden md:flex items-center gap-2 text-slate-400 hover:text-[#0EA5E9] transition-colors" },
                                 h(MessageSquare, { className: "w-5 h-5" }),
                                 h("span", { className: "text-sm" }, "Email")),
-                            h(Link, { href: "#visualizer", className: "px-3 py-1.5 sm:px-4 sm:py-2 text-sm sm:text-base bg-[#0EA5E9] hover:bg-[#0EA5E9]/90 text-[#0C4A6E] font-semibold rounded-lg transition-all shadow-2xl shadow-[#0EA5E9]/50" }, "Design Your Floor"),
+                            h(Link, { href: "#visualizer", className: "px-3 py-1.5 sm:px-4 sm:py-2 text-sm sm:text-base bg-[#0EA5E9] hover:bg-[#0EA5E9]/90 text-[#0C4A6E] font-semibold rounded-lg transition-all shadow-2xl shadow-[#0EA5E9]/50" }, "Visit Designer"),
                             h("button", { onClick: () => setShowClientHub(true), "aria-label": "Client Hub", className: "flex items-center gap-1 sm:gap-2 text-slate-500 hover:text-[#0EA5E9] transition-colors" },
                                 h(Lock, { className: "w-4 h-4" }),
                                 h("span", { className: "hidden md:inline text-sm" }, "Client Hub")))))),
